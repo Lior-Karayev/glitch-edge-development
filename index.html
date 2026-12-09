@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Glitch Edge Development — CAPITAL</title>
-  <meta name="description" content="Glitch Edge Development, creator of CAPITAL — an offline mobile economic and life simulation game.">
+  <meta name="description" content="Glitch Edge Development, creator of CAPITAL — an offline mobile economic and life simulation game with daily planning, career progression, and economic cycles.">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none';">
   <link rel="stylesheet" href="styles.css">
@@ -25,35 +25,145 @@
     <span class="badge">Independent Game Studio</span>
     <h1>CAPITAL — Economic &amp; Life Simulation</h1>
     <p class="lead">
-      Developed by <strong>Glitch Edge Development</strong>. Plan your daily schedule, build your
-      career, manage energy and living costs, and track verified career wages and living expenses in
-      a local ledger across simulated economic cycles — offline, free to download, with no ads and
-      no tracking.
+      Developed by <strong>Glitch Edge Development</strong>. Plan your daily schedule, grow your
+      career, manage energy and living costs, and navigate simulated economic cycles — offline,
+      local-only, free to download, with no ads and no tracking.
     </p>
 
+    <h2>Core Principles</h2>
     <div class="card-grid">
       <section class="card">
         <h3>Offline &amp; Private</h3>
         <p class="meta">
-          CAPITAL release builds run locally on your device without requesting network permissions,
-          user accounts, advertising SDKs, or analytics trackers.
+          Google Play release builds of CAPITAL run strictly locally on your device without
+          requesting network permissions, user accounts, advertising SDKs, or analytics trackers.
         </p>
       </section>
       <section class="card">
         <h3>Deterministic Simulation</h3>
         <p class="meta">
-          Daily planning, career applications, counteroffers, training, wages, living expenses, and
-          macroeconomic cycles advance deterministically and save locally on your device.
+          Daily plans, career offers, wages, living expenses, and macroeconomic cycles advance
+          deterministically one simulated day at a time and record into a local ledger.
         </p>
       </section>
       <section class="card">
-        <h3>Expanding Roadmap</h3>
+        <h3>Private Local Storage</h3>
         <p class="meta">
-          Early releases focus on daily planning, career progression, and economic cycles, while
-          broader business operations, property, investing, and credit tracks are actively in
-          development for upcoming updates.
+          Saves stay strictly inside CAPITAL private app storage on your device with no cloud
+          upload or external sync. Planned Google Play release builds disable Android automatic
+          cloud backup and device transfer to protect local save integrity.
         </p>
       </section>
+    </div>
+
+    <h2 id="current-features">What&rsquo;s in the Default Release Build Today</h2>
+    <p class="section-intro">
+      The features below are active in CAPITAL&rsquo;s default release configuration.
+    </p>
+
+    <div class="feature-grid">
+      <section class="card">
+        <span class="status-tag status-live">Available Today</span>
+        <h3>Daily Four-Block Planner</h3>
+        <p class="meta">
+          Assign activities across four daily time blocks — including paid Career work, online
+          course training, and recovery — while balancing energy, stress, and daily living costs.
+        </p>
+      </section>
+
+      <section class="card">
+        <span class="status-tag status-live">Available Today</span>
+        <h3>Career Progression</h3>
+        <p class="meta">
+          Browse seeded job listings, check skill eligibility, review offers, negotiate one-time
+          counteroffers, train programming to unlock higher-requirement roles, leave jobs, and
+          settle wages and living expenses in the local ledger.
+        </p>
+      </section>
+
+      <section class="card">
+        <span class="status-tag status-live">Available Today</span>
+        <h3>Four-Tab Navigation &amp; Empire Hub</h3>
+        <p class="meta">
+          Move cleanly between <strong>Home</strong>, <strong>Planner</strong>,
+          <strong>Career</strong>, and the <strong>Empire</strong> hub for fast access to your
+          dashboard, financial ledger, Profile, and upcoming track previews.
+        </p>
+      </section>
+
+      <section class="card">
+        <span class="status-tag status-live">Available Today</span>
+        <h3>Simulated Economic Cycles</h3>
+        <p class="meta">
+          Experience deterministic business cycles, shifting inflation, interest rates, and
+          industry health across simulated years — stored locally inside private app storage.
+        </p>
+      </section>
+    </div>
+
+    <h2 id="roadmap">Coming Next &amp; Planned Roadmap</h2>
+    <p class="roadmap-note">
+      <strong>Coming in Future Updates:</strong> The systems below are either gated pending release
+      save-safety verification or in active development and design. They are <strong>not</strong>
+      enabled in the default release build today, and details or timing may change as testing
+      continues.
+    </p>
+
+    <div class="card">
+      <span class="status-tag status-next">Coming in Upcoming Updates</span>
+      <h3>Near-Term Expansions</h3>
+      <ul class="summary-list">
+        <li>
+          <strong>Minute-Level Daily Planner &amp; Weekly Routines:</strong> Variable-duration
+          scheduling, free-time views, End Day forecasts, and reusable weekly routines once release
+          save-safety verification completes.
+        </li>
+        <li>
+          <strong>Business Operations:</strong> Starter business creation, business types, hiring a
+          first employee, daily operations and Strategy activities, due expenses, and owner cash
+          transfers.
+        </li>
+        <li>
+          <strong>Property Management Pilot:</strong> Starter real-estate loop for comparing and
+          acquiring starter properties, scheduling management blocks, collecting rent, and tracking
+          operating expenses.
+        </li>
+        <li>
+          <strong>Credit Bureau Starter Loan:</strong> Starter installment loan with transparent
+          principal, interest rate, repayment term, and scheduled payment tracking.
+        </li>
+        <li>
+          <strong>Dynamic Events &amp; Career On-Call:</strong> Initial dynamic event scenarios and
+          consequences.
+        </li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <span class="status-tag status-planned">Planned Roadmap</span>
+      <h3>Future Systems in Design</h3>
+      <ul class="summary-list">
+        <li>
+          <strong>Investing Track:</strong> Playable portfolio and investment management alongside
+          Career, Business, and Property.
+        </li>
+        <li>
+          <strong>Fuller Credit &amp; Loans:</strong> Detailed credit factor tracking (payment
+          history, utilization, credit age, and mix), broader loan offers, and credit applications.
+        </li>
+        <li>
+          <strong>Dynamic Events Across All Tracks:</strong> Branching events, timed decisions, and
+          consequence chains spanning Career, Business, Property, and Investing.
+        </li>
+        <li>
+          <strong>Tax System:</strong> Simulated income, property, and sales tax calculations
+          integrated into the financial ledger.
+        </li>
+        <li>
+          <strong>Skills, Reputation &amp; Achievements:</strong> Deeper progression systems
+          tracking skills, reputation, and milestones across your playthrough.
+        </li>
+      </ul>
     </div>
 
     <h2>Quick Links</h2>

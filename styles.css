@@ -8,6 +8,9 @@
   --accent: #d4a843;
   --accent-soft: rgba(212, 168, 67, 0.14);
   --ok: #34d399;
+  --ok-soft: rgba(52, 211, 153, 0.12);
+  --info: #60a5fa;
+  --info-soft: rgba(96, 165, 250, 0.12);
   --max-width: 820px;
 }
 
@@ -109,13 +112,13 @@ h1 {
 
 h2 {
   font-size: 1.25rem;
-  margin: 32px 0 10px;
+  margin: 34px 0 10px;
   color: var(--accent);
 }
 
 h3 {
   font-size: 1.05rem;
-  margin: 20px 0 8px;
+  margin: 18px 0 8px;
 }
 
 p,
@@ -139,6 +142,12 @@ li {
   margin-bottom: 24px;
 }
 
+.section-intro {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+}
+
 .badge {
   display: inline-block;
   padding: 4px 10px;
@@ -153,6 +162,36 @@ li {
   margin-bottom: 14px;
 }
 
+.status-tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  vertical-align: middle;
+  margin-bottom: 8px;
+}
+
+.status-live {
+  background: var(--ok-soft);
+  border: 1px solid rgba(52, 211, 153, 0.35);
+  color: var(--ok);
+}
+
+.status-next {
+  background: var(--accent-soft);
+  border: 1px solid rgba(212, 168, 67, 0.38);
+  color: var(--accent);
+}
+
+.status-planned {
+  background: var(--info-soft);
+  border: 1px solid rgba(96, 165, 250, 0.35);
+  color: var(--info);
+}
+
 .card {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -161,11 +200,44 @@ li {
   margin: 18px 0;
 }
 
+.card > h3:first-child {
+  margin-top: 0;
+}
+
 .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 16px;
-  margin: 20px 0;
+  margin: 18px 0;
+}
+
+.card-grid .card {
+  margin: 0;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+  margin: 16px 0 24px;
+}
+
+.feature-grid .card {
+  margin: 0;
+}
+
+.feature-grid h3 {
+  margin-top: 4px;
+}
+
+.roadmap-note {
+  background: var(--surface-alt);
+  border-left: 3px solid var(--info);
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin: 12px 0 18px;
+  color: var(--muted);
+  font-size: 0.92rem;
 }
 
 .summary-list {
@@ -175,7 +247,7 @@ li {
 }
 
 .summary-list li {
-  padding: 6px 0;
+  padding: 8px 0;
   border-bottom: 1px solid var(--border);
 }
 
